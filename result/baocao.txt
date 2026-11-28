@@ -1,0 +1,8 @@
+BAO CAO THONG KE SINH VIEN
+Tong so sinh vien: 5
+Danh sach chi tiet:
+SV01 - Nguyen Van A - CNTT1
+SV02 - Tran Thi B - CNTT1
+SV03 - Le Van C - CNTT2
+SV04 - Pham Thi D - CNTT2
+SV05 - Hoang Van E - CNTT3
