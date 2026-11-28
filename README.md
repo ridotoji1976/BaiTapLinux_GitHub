@@ -1,7 +1,7 @@
 # BÀI TẬP THỰC HÀNH LINUX
 
 ## 1. Thông tin sinh viên
-- Họ tên: Nguyen Duy Hung
+- Họ tên: Nguyễn Duy Hưng
 - Mã sinh viên:2400076
 - Lớp:CNTT1
 - Học phần: Linux và lập trình mã nguồn mở
