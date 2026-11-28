@@ -7,7 +7,7 @@
 - Học phần: Linux và lập trình mã nguồn mở
 
 ## 2. Môi trường thực hành
-- Hệ điều hành: Ubuntu
+- Hệ điều hành: linux
 - Phiên bản:
 - Git version:
 
@@ -32,5 +32,5 @@
 ## 5. Kết quả Git và GitHub
 - Repository: BaiTapLinux_GitHub
 - Số lượng commit: 2
-- Đường dẫn GitHub: https://github.com/USERNAME/BaiTapLinux_GitHub
+- Đường dẫn GitHub: https://github.com/ridotoji1976/BaiTapLinux_GitHub
 
